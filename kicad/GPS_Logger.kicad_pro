@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -694,7 +694,7 @@
       {
         "filename": "GPS_Logger.kicad_sch",
         "name": "GPS_Logger",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "f0c97cd8-6925-4382-aef3-fe5ec91270cc"
       }
     ],
     "used_designators": "",
@@ -703,7 +703,7 @@
   "sheets": [
     [
       "f0c97cd8-6925-4382-aef3-fe5ec91270cc",
-      "Root"
+      "GPS_Logger"
     ]
   ],
   "text_variables": {},

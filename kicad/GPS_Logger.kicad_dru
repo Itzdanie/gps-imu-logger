@@ -1,0 +1,9 @@
+(version 1)
+
+# 2026-11-05: J8 (U2 Row B socket) courtyard overlaps mounting hole H1 by ~1 mm.
+# H1 lines up with U2's corner mounting hole. Accepted by Daniel: use ROUND M2.5 hardware only
+# at H1 (screw head / standoff <= 4.5 mm dia); a hex standoff will hit the J8 socket body.
+(rule "H1_under_U2_socket_J8"
+	(constraint courtyard_clearance (min 0mm))
+	(severity ignore)
+	(condition "(A.Reference == 'H1' && B.Reference == 'J8') || (A.Reference == 'J8' && B.Reference == 'H1')"))
